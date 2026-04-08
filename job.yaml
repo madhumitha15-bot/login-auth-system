@@ -1,0 +1,12 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: login-job
+spec:
+  template:
+    spec:
+      containers:
+      - name: login-container
+        image: login-app
+        imagePullPolicy: Never
+      restartPolicy: Never
